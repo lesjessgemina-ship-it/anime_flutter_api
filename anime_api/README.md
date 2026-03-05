@@ -1,4 +1,4 @@
-# anime_api
+# anime
 
 A new Flutter project.
 

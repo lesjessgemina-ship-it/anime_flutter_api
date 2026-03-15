@@ -68,6 +68,12 @@ flutter build ios --release
 flutter build web --release
 ```
 
+## Demo
+
+### Preview (GIF)
+
+![Anime Explorer Demo](lib/Animeexplorer.gif)
+
 Important Notes
 - SSL certificate validation may be bypassed in development — remove this for production.
 - The app uses the project's Anime API for content; no real transactions occur.
